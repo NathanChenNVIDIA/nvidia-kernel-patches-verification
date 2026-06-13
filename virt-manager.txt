@@ -1,0 +1,18 @@
+# NVIDIA Grace I/O Virtualization (IOV) virt-manager Patches
+# Format: COMMIT_SHA | TITLE
+#
+# This list is organized by the same groupings found in
+# the NVIDIA Grace I/O Virtualization Software Patches
+# and Configurations Guide.
+#
+# https://docs.nvidia.com/dccpu/patches-config-guide/index.html
+#
+
+
+
+# Virt-manager I/O Virtualization: GPU Passthrough
+##################################################
+
+53df7b496b6f | virtinst: add support for acpi-generic-initiator
+411f019f81a0 | virtinst: add support for pcihole64
+9ab2918face1 | virtinst: add support for iommufd
